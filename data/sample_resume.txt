@@ -1,0 +1,88 @@
+# Guy Jules KOULO
+
+**Technicien Informatique**  
+Lomé, Togo  
+📧 guyjuleskoulo@gmail.com  
+📞 (+228) 92 88 09 50  
+🔗 [linkedin.com/in/guy-jules-koulo-ba7435231](https://www.linkedin.com/in/guy-jules-koulo-ba7435231)
+
+---
+
+Professionnel dynamique dans le domaine de la **sécurité informatique** avec plus de 2 ans d’expérience. Spécialisé en surveillance des menaces, assistance informatique et mise en œuvre de solutions de sécurité conformes aux normes du secteur.  
+Diplômé en Sécurité Informatique et Cybersécurité, avec une expertise reconnue en gestion des vulnérabilités. Capable d’apporter des solutions concrètes pour renforcer la sécurité des systèmes et créer de la valeur ajoutée pour toute entreprise.
+
+## Expérience Professionnelle
+
+**Technicien systèmes et réseaux**  
+Togo 3000 Informatique — Lomé, Togo  
+*Août 2025 – Présent*
+
+- Maintenance et surveillance des systèmes et réseaux informatiques
+- Résolution d’incidents techniques pour garantir la continuité des opérations
+- Installation et configuration d’équipements réseau avec application des mises à jour pour optimiser performances et sécurité
+- Support aux utilisateurs finaux (diagnostic et résolution problèmes hardware/software)
+- Évaluation des besoins clients en connectivité et mise en œuvre de solutions fiables
+
+**Administrateur Sécurité Informatique**  
+IPSEC SECURENET — Lomé, Togo  
+*Avril 2023 – Juillet 2025*
+
+- Résolution rapide de problèmes techniques et assistance pour améliorer la satisfaction client
+- Test, installation et mise à niveau de matériel et logiciels
+- Évaluation des besoins clients et implémentation de solutions conformes (incluant équipements de télécommunication)
+- Surveillance continue des menaces émergentes et application des meilleures pratiques du secteur
+
+**Développeur Web (Freelance)**  
+Lomé, Togo  
+*Juillet 2023 – Mars 2024*
+
+- Conception et développement de solutions web (Python, PHP, JavaScript, Symfony, NestJS)
+- Installation, optimisation et maintenance d’applications (amélioration performances, sécurité et fiabilité)
+- Résolution d’incidents techniques
+- Analyse des besoins clients, traduction en solutions techniques et formation des utilisateurs finaux
+
+## Formation
+
+**Licence (Bachelor) – Sécurité Informatique et Cybersécurité**  
+Université de Kara — Kara, Togo  
+*2020 – 2023*
+
+## Certifications
+
+- **Google Cybersecurity Professional Certificate**  
+  Google via Coursera  
+  [Lien du certificat](https://coursera.org/share/d427e027db8a03732f905f31eb376cbf)
+
+- **Data Engineer Certification**  
+  DataCamp  
+  [Lien du certificat](https://www.datacamp.com/certificate/DE0011692995662)
+
+## Compétences Techniques
+
+- **Cybersécurité** : Analyse de risques, Systèmes de prévention des intrusions (IPS), Gestion des droits d’accès
+- **Systèmes** : Windows, Linux (Ubuntu, Ubuntu Server)
+- **Réseaux** : Maintenance et configuration équipements réseau
+- **Développement** : Python, PHP, JavaScript, Java, Symfony, NestJS
+- **Outils & Versioning** : Git / GitLab / GitHub, n8n
+- **Bases de données** : MySQL, PostgreSQL, Oracle
+- **Bureautique** : Suite Microsoft Office
+- **Autres** : Relation client, Formation d’utilisateurs
+
+## Langues
+
+- **Français** : Natif  
+- **Anglais** : Intermédiaire
+
+## Références
+
+**M. Gédéon ESSOTINA**  
+CEO, IPSEC SECURENET  
+📧 ceo@ipsecsecure.net  
+📞 (+228) 91 77 78 85  
+« Collaborateur rigoureux, excellent dans l’analyse des risques et la rédaction de rapports. »
+
+**Ing. KPATCHA Benedictus Komla**  
+Ingénieur réseau  
+📧 benerus92@gmail.com  
+📞 (+228) 91 76 09 88  
+« Compétent dans la gestion des réseaux et le support technique, apportant une expertise précieuse aux projets d’infrastructure. »
